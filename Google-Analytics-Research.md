@@ -1,6 +1,3 @@
-# Intro
-# Volumes
-# Articles
 # Dev
 ## Analytics
 ### [Google Analytics](https://analytics.google.com/) Setup
