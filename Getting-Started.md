@@ -5,7 +5,7 @@ Node.js version 20.9.0+
 pnpm
 ```
 
-### Quick Start 
+## Quick Start 
 
 1. First [clone the repo](https://github.com/dggpoliticalaction/org-repo.git) and navigate to the `pragmatic-papers` app.
 ```
@@ -28,7 +28,7 @@ pnpm dev
 
   - View Pragmatic Papers Development: `http://localhost:8000`
 
-### Seeding the Database
+## Seeding the Database
 
 In order to see some basic content and website functionality it is key to seed your development database with mock content.
 
