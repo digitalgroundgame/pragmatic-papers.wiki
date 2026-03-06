@@ -1,4 +1,4 @@
-Welcome to the org-repo wiki!
+Welcome to The Pragmatic Papers repository wiki!
 
 ## Table of Contents
 
