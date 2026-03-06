@@ -1,4 +1,4 @@
-# The Pragmatic Papers Wiki
+Welcome to The Pragmatic Papers Wiki!
 
 ## Table of Contents
 
