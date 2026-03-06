@@ -16,7 +16,7 @@ cd org-repo/apps/pragmatic-papers
 ```
 pnpm install
 ```
-3. copy the example .env files 
+3. copy the example .env file
 ```
 cp apps/pragmatic-papers/.env.example apps/pragmatic-papers/.env
 ```
