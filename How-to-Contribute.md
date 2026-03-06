@@ -11,6 +11,5 @@ We welcome contributions! All development work is organized through GitHub Issue
 5. Address reviewer feedback and iterate on your PR
 6. Once approved, your PR will be merged into `dev`
 
-## Tips
-
-**Auto-close issues**: Include `Closes #123` in your PR description to automatically close the related issue when merged.
+> [!TIP]
+> **Auto-close issues**: Include `Closes #123` in your PR description to automatically close the related issue when merged.
