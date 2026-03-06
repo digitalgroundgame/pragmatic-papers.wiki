@@ -1,7 +1,7 @@
 ## Current Initiatives
 
 ### The Pragmatic Papers Rebrand 
-Due March 18th 2026
+Due March 18th 2026 https://github.com/dggpoliticalaction/org-repo/milestone/2
 
 ### Improve the Wiki
 We are working on providing evergreen information here for our non-discord contributors. https://github.com/dggpoliticalaction/org-repo/issues/365
