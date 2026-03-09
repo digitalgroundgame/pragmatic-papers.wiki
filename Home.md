@@ -9,5 +9,5 @@ Welcome to The Pragmatic Papers Wiki!
 ### Tutorials
 - [Create Seeds](https://github.com/dggpoliticalaction/org-repo/issues/365#issuecomment-4014839353) - WORK IN PROGRESS
 
-### Guides
+### Information
 - [Story Points](https://github.com/dggpoliticalaction/org-repo/wiki/Story-Points)
