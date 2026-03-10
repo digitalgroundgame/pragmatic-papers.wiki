@@ -16,7 +16,7 @@ Most Issues and Pull Requests wont require seed articles. A general rule of thum
 
 Seed creation is a great use case for AI Agents. Simply ask the agent to create a seeding article for your new feature. Review the results to ensure the feature demonstration article meets your requirements. When your Pull Request is reviewed, reviewers can use your seed article to test the behavior of your new feature.
 
-## Seed Utility Functions
+## Utility Functions
 
 ### Rich Text Utilities (`richtext.ts`)
 
