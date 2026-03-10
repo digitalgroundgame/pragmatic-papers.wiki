@@ -44,21 +44,6 @@ Seed creation is a great use case for AI Agents. Simply ask the agent to create 
 ### Article Utilities (`articles.ts`)
 
 - `createArticle(payload, options)` - Creates a published article with defaults
-
-```typescript
-interface CreateArticleOptions {
-  title: string
-  content: LexicalContent
-  authors: number[]
-  slug: string
-  meta?: {
-    title?: string | null
-    description?: string | null
-    image?: number | null
-  }
-}
-```
-
 - `validateWriters(writers)` - Throws if no writers provided
 - `getWriterOrThrow(writers, index)` - Gets writer by index with validation
 
