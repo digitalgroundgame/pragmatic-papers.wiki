@@ -3,12 +3,12 @@ Welcome to The Pragmatic Papers Wiki!
 ## Table of Contents
 
 ### Introduction
-- [Getting Started](https://github.com/dggpoliticalaction/org-repo/wiki/Getting-Started)
-- [How to Contribute](https://github.com/dggpoliticalaction/org-repo/wiki/How-to-Contribute)
-- [Environments](https://github.com/dggpoliticalaction/org-repo/wiki/Environments)
+- [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started)
+- [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute)
+- [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments)
 
 ### Tutorials
-- [Seeding the Database](https://github.com/dggpoliticalaction/org-repo/wiki/Seeding-The-Database)
+- [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
 
 ### Information
-- [Story Points](https://github.com/dggpoliticalaction/org-repo/wiki/Story-Points)
+- [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points)
