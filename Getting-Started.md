@@ -15,7 +15,7 @@ pnpm
 
    This is required to install packages from private GitHub Packages (e.g. `@digitalgroundgame/fonts`). 
 
-   Create a token at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope.
+   Create a __Classic Token__ at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope.
 
    [.npmrc docs](https://docs.npmjs.com/cli/v8/configuring-npm/npmrc#auth-related-configuration)
 
