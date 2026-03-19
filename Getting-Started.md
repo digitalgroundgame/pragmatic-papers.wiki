@@ -7,26 +7,39 @@ pnpm
 
 ## Quick Start 
 
-1. First [clone the repo](https://github.com/dggpoliticalaction/org-repo.git) and navigate to the `pragmatic-papers` app.
-```
-git clone https://github.com/dggpoliticalaction/org-repo.git
-cd org-repo/apps/pragmatic-papers
-```
-2. This repository uses `pnpm` as a package manager. install the dependencies:
-```
-pnpm install
-```
-3. copy the example .env file
-```
-cp apps/pragmatic-papers/.env.example apps/pragmatic-papers/.env
-```
-4. Start dev environment 
-```
-pnpm dev
-```
-5. Use a browser to view the applications,
+1. [Clone the repo](https://github.com/digitalgroundgame/pragmatic-papers.git) and `cd` into it.
 
-  - View Pragmatic Papers Development: `http://localhost:8000`
+2. Run `pnpm install`. The preinstall hook copies `apps/pragmatic-papers/.env` from `.env.example` if missing.
+
+3. Add a **Classic GitHub Personal Access Token (PAT)**. 
+
+   This is required to install packages from private GitHub Packages (e.g. `@digitalgroundgame/fonts`). 
+
+   Create a token at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope.
+
+   [.npmrc docs](https://docs.npmjs.com/cli/v8/configuring-npm/npmrc#auth-related-configuration)
+
+   ### Mac/Linux — add to ~/.npmrc:
+
+   ```
+   GH_FONT_READ=ghp_your_token
+   ```
+
+   ### Windows — set a user environment variable:
+
+   ```powershell
+   [System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token", "User")
+   ```
+
+   > **Tip:** Restart your terminal (and IDE if it runs the install) after setting environment variables so they take effect.
+
+4. Start dev:
+
+   ```bash
+   pnpm dev
+   ```
+
+5. Open [http://localhost:8000](http://localhost:8000).
 
 ## Seeding the Database
 
