@@ -17,7 +17,7 @@ pnpm
 
    If you do have access, create a **Classic GitHub Personal Access Token (PAT)** at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope, then add one of the following to your **global** `~/.npmrc` (create the file if it doesn't exist):
 
-   **Option A — hardcode the token directly:**
+   **Option A (Recommended) — add the token to your global .npmrc:**
    ```
    # ~/.npmrc
    //npm.pkg.github.com/:_authToken=ghp_your_token_here
