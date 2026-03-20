@@ -29,7 +29,7 @@ pnpm
    [System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token", "User")
    ```
 
-   > **Tip:** Restart your terminal (and IDE if it runs the install) after setting environment variables so they take effect.
+   > **Tip:** Sometimes you may need to restart your terminal and/or IDE after setting environment variables in order for them to take effect.
 
 4. Start dev:
 
