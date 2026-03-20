@@ -11,27 +11,7 @@ pnpm
 
 2. Run `pnpm install`. The preinstall hook copies `apps/pragmatic-papers/.env` from `.env.example` if missing.
 
-3. **(Optional) Install private fonts.**
-
-   The `@digitalgroundgame/fonts` package contains the proprietary display font. It is optional — the site works without it, falling back to system fonts. If you don't have access, skip this step.
-
-   If you do have access, create a **Classic GitHub Personal Access Token (PAT)** at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope, then add one of the following to your **global** `~/.npmrc` (create the file if it doesn't exist):
-
-   **Option A (Recommended) — add the token to your global .npmrc:**
-   ```
-   # ~/.npmrc
-   //npm.pkg.github.com/:_authToken=ghp_your_token_here
-   ```
-
-   **Option B — reference a shell environment variable (e.g. in `~/.zshrc` or `~/.bashrc`):**
-   ```
-   # ~/.zshrc or ~/.bashrc
-   export GH_FONT_READ=ghp_your_token_here
-   ```
-
-   > **Never commit tokens.** Both options store credentials on your machine only — not in the project's `.npmrc`.
-
-   Re-run `pnpm install` after adding the token. You should see `✓ Fonts copied to public/fonts` in the output.
+3. _(Optional)_ Set up the private display font — see [Private Font Setup](#private-font-setup) below.
 
 4. Start dev:
 
@@ -40,6 +20,20 @@ pnpm
    ```
 
 5. Open [http://localhost:8000](http://localhost:8000).
+
+## Private Font Setup
+
+The `@digitalgroundgame/fonts` package contains the proprietary display font. It is optional — the site works without it, falling back to system fonts. If you don't have access, skip this section.
+
+If you do have access, create a **Classic GitHub Personal Access Token (PAT)** at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope, then add the following to your global `~/.npmrc` (create the file if it doesn't exist):  
+
+```
+//npm.pkg.github.com/:_authToken=ghp_your_token_here
+```
+
+> **Never commit tokens.** Store installation credentials in your global `~/.npmrc` only — not in the project's `.npmrc`.
+
+Re-run `pnpm install` after setting up your credentials. You should see `✓ Fonts copied to public/fonts` in the output.
 
 ## Seeding the Database
 
@@ -67,3 +61,10 @@ Here are the most important scripts available in the root `package.json`:
 - `pnpm format`: Format files with `prettier`.
 - `pnpm check-types`: Runs typescript compiler in no emit mode to check for type errors.
 - `pnpm migrate:create "name_of_migration"`: Create the necessary migrations for your Pull Request, if the underlying data has changed. This is necessary in order to deploy your Pull Request on to our staging environment.
+
+> [!NOTE]
+> **Development Migrations**
+>
+> You do not need to run migrations against your development database, because Drizzle will have already pushed any changes to the docker container for you.
+>
+> Payload uses Drizzle ORM's powerful push mode to automatically sync data changes to your database for you while in development mode. By default, this is enabled and is the suggested workflow to using Postgres and Payload while doing local development.
