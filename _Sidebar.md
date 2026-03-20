@@ -1,7 +1,7 @@
 ## Current Initiatives
 
-### The Pragmatic Papers Rebrand 
-Due March 18th 2026 https://github.com/digitalgroundgame/pragmatic-papers/milestone/2
+### Rebrand Bug Bash 🐛🐜🪲🐞🦗🪳🦟🪰
+Due March 22nd, 2026 https://github.com/digitalgroundgame/pragmatic-papers/milestone/3
 
 ### Improve the Wiki
 We are working on providing evergreen information here for our non-discord contributors. https://github.com/digitalgroundgame/pragmatic-papers/issues/365
