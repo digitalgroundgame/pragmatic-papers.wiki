@@ -19,6 +19,7 @@ pnpm
 
    **Option A — hardcode the token directly:**
    ```
+   # ~/.npmrc
    //npm.pkg.github.com/:_authToken=ghp_your_token_here
    ```
 
