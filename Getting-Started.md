@@ -51,6 +51,8 @@ In order to see some basic content and website functionality it is key to seed y
 > [!TIP]
 > If your docker database ever gets into a unrecoverable state, or you are switch branches that have different database schemas, be sure to run `pnpm dev:db-nuke` to blow away your database and start fresh.
 
+Read more about [Seeding The Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-the-Database)
+
 ## Helpful Commands
 
 Here are the most important scripts available in the root `package.json`:
