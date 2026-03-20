@@ -27,10 +27,6 @@ pnpm
    # ~/.zshrc or ~/.bashrc
    export GH_FONT_READ=ghp_your_token_here
    ```
-   ```
-   # ~/.npmrc
-   //npm.pkg.github.com/:_authToken=${GH_FONT_READ}
-   ```
 
    > **Never commit tokens.** Both options store credentials on your machine only — not in the project's `.npmrc`.
 
