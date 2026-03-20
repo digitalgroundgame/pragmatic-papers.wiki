@@ -64,4 +64,4 @@ Here are the most important scripts available in the root `package.json`:
 - `pnpm format`: Format all applications.
 - `pnpm check-types`: Run typescript to check for type errors.
 - `pnpm ci`: A script for running in a CI environment.
-- `pnpm migrate:create "name_of_migration"`: Create the necessary migrations for your Pull Request, if the underlying data has changed.
+- `pnpm migrate:create "name_of_migration"`: Create the necessary migrations for your Pull Request, if the underlying data has changed. This is necessary to run in order for your Pull Request to successfully deploy on staging.
