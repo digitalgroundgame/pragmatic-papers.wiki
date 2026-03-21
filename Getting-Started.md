@@ -25,15 +25,33 @@ pnpm
 
 The `@digitalgroundgame/fonts` package contains the proprietary display font. It is optional — the site works without it, falling back to system fonts. If you don't have access, skip this section.
 
-If you do have access, create a **Classic GitHub Personal Access Token (PAT)** at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope, then add the following to your global `~/.npmrc` (create the file if it doesn't exist):  
+If you do have access, create a **Classic GitHub Personal Access Token (PAT)** at [GitHub Settings → Tokens](https://github.com/settings/tokens) with the `read:packages` scope.
+
+Set `GH_FONT_READ` in your environment, it will be referenced by our project's `.npmrc`:
 
 ```
-//npm.pkg.github.com/:_authToken=ghp_your_token_here
+//npm.pkg.github.com/:_authToken=${GH_FONT_READ}
 ```
 
-> **Never commit tokens.** Store installation credentials in your global `~/.npmrc` only — not in the project's `.npmrc`.
+Set the variable in your shell:
+
+- **Mac/Linux** — add to `~/.zshrc` or `~/.bashrc`:
+  ```bash
+  # ~/.zshrc
+  export GH_FONT_READ=ghp_your_token_here
+  ```
+- **Windows (PowerShell)** — set permanently for your user:
+  ```powershell
+  [System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token_here", "User")
+  ```
+  Alternatively, open **System Properties → Advanced → Environment Variables** (search "environment variables" in the Start menu) and add `GH_FONT_READ` under "User variables".
+
+Restart your terminal after setting the variable.[text](url)
 
 Re-run `pnpm install` after setting up your credentials. You should see `✓ Fonts copied to public/fonts` in the output.
+
+> [!WARNING]
+> You will see console warnings until GH_FONT_READ is set as an environment variable during development.
 
 ## Seeding the Database
 
