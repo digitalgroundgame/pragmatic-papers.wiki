@@ -19,7 +19,7 @@ git push origin release/v2.0.1
 
 Point `release/v2.0.1` to `main`
 
-## Tagging
+## Creating the Tag
 
 ```bash
 git checkout main
