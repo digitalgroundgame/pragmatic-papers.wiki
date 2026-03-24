@@ -9,6 +9,7 @@ Welcome to The Pragmatic Papers Wiki!
 
 ### Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
+- [Creating Releases & Tags](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases-&-Tags)
 
 ### Information
 - [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points)
