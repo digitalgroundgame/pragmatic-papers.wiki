@@ -1,10 +1,10 @@
 ## How to cut a Hotfix Release for `main`
 
-Our branch protection rules require PRs to be reviewed and approved before merging.
+Our branch protection rules require a Pull Request (PR) to be reviewed and approved before merging.
 
 This means we need to create a new branch from main, make our changes, create a PR, get it reviewed and approved, then merge.
 
-This process is repeated a second time in order to back-merge those changes from main to dev via a second branch and PR.
+This process is repeated a second time in order to back-merge those changes from `main` to `dev` via a second branch and PR.
 
 The flow is:
 
