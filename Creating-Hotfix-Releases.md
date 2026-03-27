@@ -45,9 +45,12 @@ git push origin v1.0.0
 6. Back-merge local hotfix branch to dev
 
 ```bash
-git push origin hotfix/my-hotfix-branch
+git checkout dev
+git pull origin dev
+git checkout -b chore/back-merge-v1.0.0
+git merge origin/main -m "Back-merge main into dev after v1.0.0 hotfix"
+git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
-# -B is optional since dev is the default branch
 ```
 
 6. Get it reviewed and approved, then merge.
