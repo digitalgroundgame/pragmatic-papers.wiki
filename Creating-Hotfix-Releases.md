@@ -13,6 +13,12 @@ hotfix/my-hotfix    →  PR → main       (branch 1)
 chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
 ```
 
+## Why is this necessary?
+
+Hotfixes on main allow us to make patches to production without catching `main` all the way up to `dev`.
+
+Back-merging allows us to keep both branches histories linear.
+
 ## Step by Step
 
 1. Create a new branch from main
