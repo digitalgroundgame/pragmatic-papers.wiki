@@ -27,7 +27,7 @@ git checkout -b hotfix/my-hotfix-branch
 
 2. Make your changes
 
-**Remember to bump the version in your commit.** This version should match the tag on step 5.
+**Remember to bump the `package.json` version in one your commits.** This version should match the tag on step 5.
 
 ```bash
 git add .
