@@ -11,6 +11,8 @@ hotfix/my-hotfix    →  PR → main       (branch 1)
 chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
 ```
 
+## Step by Step
+
 1. Create a new branch from main
 
 ```bash
