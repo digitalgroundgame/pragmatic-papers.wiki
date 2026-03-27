@@ -17,7 +17,9 @@ chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
 
 Hotfixes on main allow us to make patches to production without catching `main` all the way up to `dev`.
 
-Back-merging allows us to keep both branches histories linear.
+This way we can address critical problems with production without having to wait for a full `dev` release.
+
+Back-merging allows us to keep both branches histories linear and in-sync.
 
 ## Step by Step
 
