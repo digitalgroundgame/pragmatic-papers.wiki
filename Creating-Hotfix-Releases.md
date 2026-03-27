@@ -4,6 +4,13 @@ Our branch protection rules require PRs to be reviewed and approved before mergi
 
 This means we need to create a new branch from main, make our changes, create a PR, get it reviewed and approved, then merge.
 
+The flow is:
+
+```
+hotfix/my-hotfix    →  PR → main       (branch 1)
+chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
+```
+
 1. Create a new branch from main
 
 ```bash
