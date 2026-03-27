@@ -27,5 +27,4 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 
 ### Reference
 - [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points) — How we estimate work
-- [Documentation](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Documentation) — Standards and guidelines
----
+- [Useful Links](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Useful-Links) — Documentation and other links
