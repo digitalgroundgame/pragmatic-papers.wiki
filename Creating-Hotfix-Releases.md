@@ -31,7 +31,7 @@ Every commit here will be merged linearly onto `main`. Consider rebasing to tidy
 
 > [!INFO]
 > If you want, this branch can contain two commits: the fix, and the `Release v1.0.0` commit that only changes `package.json`.
-> Our releases are based on the tags which can point to any commit, so a separate commit isn't mandatory, but could be informative the git history itself.
+> Our releases are based on the tags which can point to any commit, so a separate commit isn't mandatory, but could be informative for the git history itself.
 
 **Remember to bump the `package.json` version in your PR.** This version should match the tag on step 5.
 
