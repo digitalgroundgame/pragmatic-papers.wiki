@@ -8,6 +8,14 @@ We welcome contributions! All development work is organized through GitHub Issue
 5. Address reviewer feedback and iterate on your PR.
 6. Once approved, your PR will be merged into `dev`.
 
+## Additional Information
+
+Upon creating a pull request you will see a template to use as a starting point. Please provide context of your changes, and include a list of tasks for reviewers to follow in order to test your changes.
+
+Feel free to request reviews on your PR from other contributors.
+
+Be on the lookout for any comments to reply or resolve on your pull request.
+
 > [!NOTE]
 > We encourage high quality code contributions. We embrace using agents within our codebase, but be sure the final PR is concise and follows `react`, `payloadcms` and `next.js` best practices.
 
