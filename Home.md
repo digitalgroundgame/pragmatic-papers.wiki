@@ -1,6 +1,6 @@
 <img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/favicon.svg" height="14" /> **The Pragmatic Papers Wiki**
 
-<img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="38" />
+<img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="34" />
 
 Welcome to the official wiki for **The Pragmatic Papers** — your go-to resource for onboarding, workflows, and team conventions.
 
