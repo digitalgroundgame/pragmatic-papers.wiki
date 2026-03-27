@@ -8,8 +8,8 @@ We welcome contributions! All development work is organized through GitHub Issue
 5. Address reviewer feedback and iterate on your PR
 6. Once approved, your PR will be merged into `dev`
 
-> [!TIP]
-> **Auto-close issues**: Include `Closes #123` in your PR description to automatically close the related issue when merged.
+> [!NOTE]
+> We encourage high quality code contributions. We embrace using agents within our codebase, but be sure the final PR is concise and follows `react`, `payloadcms` and `next.js` best practices.
 
 ## Future Reading
 
