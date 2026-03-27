@@ -13,3 +13,4 @@ Welcome to The Pragmatic Papers Wiki!
 
 ### Information
 - [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points)
+- [Documentation](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Documentation)
