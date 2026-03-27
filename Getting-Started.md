@@ -75,17 +75,17 @@ Here are the most important scripts available in the root `package.json`:
 - `pnpm dev:db`: Start the development docker container. This happens automatically when running `pnpm dev`.
 - `pnpm dev:db-down`: Stop the development docker container.
 - `pnpm dev:db-nuke`: Stop the container *and* remove the database volume.
-- `pnpm lint`: Lint files with `eslint`.
-- `pnpm format`: Format files with `prettier`.
+- `pnpm lint:fix`: Lint files with `eslint`.
+- `pnpm format:fix`: Format files with `prettier`.
 - `pnpm check-types`: Runs typescript compiler in no emit mode to check for type errors.
-- `pnpm migrate:create "name_of_migration"`: Create the necessary migrations for your Pull Request, if the underlying data has changed. This is necessary in order to deploy your Pull Request on to our staging environment.
+- `pnpm migrate:create "name_of_migration"`: Create the necessary database migrations for your pull request. 
 
 > [!NOTE]
 > **Database Migrations**
 >
 > You do not need to run migrations against your development database, since Drizzle ORM's push mode automatically syncs data changes to your database while in development mode.
 >
-> Migrations will be required for staging & production environments.
+> Migrations will be required for preview, staging & production environments to properly deploy.
 
 ## Further Reading
 
