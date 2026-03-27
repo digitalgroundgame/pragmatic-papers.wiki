@@ -11,10 +11,13 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 
 ## Table of Contents
 
-### Getting Started
+### Quick Start
 - [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started) — Set up the project locally
 - [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute) — Branching strategy, code style, and PR etiquette
+
+### Development
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — Dev, staging, and production overview
+- [Architecture Overview](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture-Overview)
 
 ### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
