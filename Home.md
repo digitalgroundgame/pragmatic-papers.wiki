@@ -1,7 +1,8 @@
-Welcome to The Pragmatic Papers Wiki!
+<img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="40" />
 
 Welcome to the official wiki for **The Pragmatic Papers** — your go-to resource for onboarding, workflows, and team conventions.
 
+> [!NOTE] 
 > New here? Start with [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started) and [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute).
 
 ---
