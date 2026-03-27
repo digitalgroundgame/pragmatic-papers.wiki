@@ -1,0 +1,51 @@
+## Cutting Hotfix Releases for `main`
+
+Our branch protection rules require PRs to be reviewed and approved before merging.
+
+This means we need to create a new branch from main, make our changes, create a PR, get it reviewed and approved, then merge.
+
+1. Create a new branch from main
+
+```bash
+git checkout main
+git pull origin main
+git checkout -b hotfix/my-hotfix-branch
+```
+
+2. Make your changes
+
+```bash
+git add .
+git commit -m "fix: hotfix message"
+git push origin hotfix/my-hotfix-branch
+```
+
+3. Create a pull request from your branch to main
+
+```bash
+gh pr create -f -B main
+```
+
+4. Get it reviewed and approved, then merge.
+
+5. Tag the release
+
+```bash
+git checkout main
+git pull origin main
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+> [!NOTE]
+> We use [semantic versioning](https://semver.org/) for our tags.
+
+5. Back-merge local hotfix branch to dev
+
+```bash
+git push origin hotfix/my-hotfix-branch
+gh pr merge -f -B dev
+# -B is optional since dev is the default branch
+```
+
+6. Get it reviewed and approved, then merge.
