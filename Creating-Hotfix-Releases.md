@@ -89,3 +89,8 @@ gh pr create -f -B dev
 ```
 
 8. Get it reviewed and approved, then merge.
+
+## Further Reading
+
+- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
+- [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests)
