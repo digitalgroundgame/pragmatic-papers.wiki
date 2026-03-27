@@ -53,4 +53,9 @@ git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-7. Get it reviewed and approved, then merge.
+7. Get it reviewed and approved, then merge. Delete the hotfix branch.
+
+```bash
+git branch -d hotfix/my-hotfix-branch
+git push origin --delete hotfix/my-hotfix-branch
+```
