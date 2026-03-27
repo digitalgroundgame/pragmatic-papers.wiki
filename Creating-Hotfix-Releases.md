@@ -45,17 +45,27 @@ gh pr create -f -B main
 
 5. Tag the release
 
+You will need a GPG Key registered with your GitHub User Account to sign the tag with `-s`.
+
 ```bash
 git checkout main
 git pull origin main
-git tag v1.0.0
+git tag v1.0.0 -m "v1.0.0" -s
 git push origin v1.0.0
 ```
 
 > [!NOTE]
 > We use [semantic versioning](https://semver.org/) for our tags.
 
-6. Back-merge local hotfix branch to dev
+6. Create the release
+
+```bash
+gh release create v2.0.1 -target main -t "v2.0.1"
+```
+
+After making the release, go to 
+
+7. Back-merge local hotfix branch to dev
 
 Back-merge branches must be prefixed as `chore/back-merge-*`
 
@@ -68,4 +78,4 @@ git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-7. Get it reviewed and approved, then merge.
+8. Get it reviewed and approved, then merge.
