@@ -20,7 +20,9 @@ All previews use staging as their database to copy from. Be sure to create usefu
 
 ## Production
 
-Production is located at https://pragmaticpapers.com. Production is currently only accessible by trusted members on a need-to-have basis.
+Production is located at https://pragmaticpapers.com. 
+
+Production is only accessible by trusted members on a need-to-have basis.
 
 ## Further Reading
 
