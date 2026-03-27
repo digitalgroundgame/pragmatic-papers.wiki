@@ -1,4 +1,6 @@
-<img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="40" />
+## <img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/favicon.svg" height="19" /> The Pragmatic Papers Wiki
+
+<img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="38" />
 
 Welcome to the official wiki for **The Pragmatic Papers** — your go-to resource for onboarding, workflows, and team conventions.
 
@@ -23,5 +25,4 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 ### Reference
 - [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points) — How we estimate work
 - [Documentation](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Documentation) — Standards and guidelines
-
 ---
