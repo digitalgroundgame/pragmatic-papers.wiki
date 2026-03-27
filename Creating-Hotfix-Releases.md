@@ -53,4 +53,4 @@ git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-6. Get it reviewed and approved, then merge.
+7. Get it reviewed and approved, then merge.
