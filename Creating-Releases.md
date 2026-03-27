@@ -5,7 +5,7 @@ When dev is ready to release, we open a PR directly from `dev` into `main`.
 
 The flow is:
 ```
-feature/my-feature    →  PR → dev
+release/v1.0.0        →  PR → dev
 dev                   →  PR → main
 ```
 
@@ -60,7 +60,7 @@ git push origin v1.0.0
 ```
 
 > [!NOTE]
-> We use [[semantic versioning](https://semver.org/)](https://semver.org/) for our tags.
+> We use [semantic versioning](https://semver.org/) for our tags.
 
 8. Create the release
 ```bash
