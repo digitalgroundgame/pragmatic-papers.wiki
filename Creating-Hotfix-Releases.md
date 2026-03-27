@@ -27,7 +27,13 @@ git checkout -b hotfix/my-hotfix-branch
 
 2. Make your changes
 
-**Remember to bump the `package.json` version in one your commits.** This version should match the tag on step 5.
+Every commit here will be merged linearly onto `main`. Consider rebasing to tidy up your commit history once your branch changes are done.
+
+> [!INFO]
+> If you want, this branch can contain two commits: the fix, and the `Release v1.0.0` commit that only changes `package.json`.
+> Our releases are based on the tags which can point to any commit, so a separate commit isn't mandatory, but could be informative the git history itself.
+
+**Remember to bump the `package.json` version in your PR.** This version should match the tag on step 5.
 
 ```bash
 git add .
@@ -41,11 +47,11 @@ git push origin hotfix/my-hotfix-branch
 gh pr create -f -B main
 ```
 
-4. Get it reviewed and approved, then merge.
+4. Get it reviewed and approved, then Merge (Normal Merge) it into main.
 
 5. Tag the release
 
-You will need a GPG Key registered with your GitHub User Account to sign the tag with `-s`.
+You will need a GPG Key registered with your GitHub User Account to sign the tag with `-s`. Signed tags get a verified badge on GitHub.com.
 
 ```bash
 git checkout main
@@ -60,10 +66,8 @@ git push origin v1.0.0
 6. Create the release
 
 ```bash
-gh release create v2.0.1 -target main -t "v2.0.1"
+gh release create v1.0.0 -target main -t "v1.0.0"
 ```
-
-After making the release, go to 
 
 7. Back-merge local hotfix branch to dev
 
