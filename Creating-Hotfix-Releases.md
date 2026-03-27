@@ -4,7 +4,7 @@ Our branch protection rules require PRs to be reviewed and approved before mergi
 
 This means we need to create a new branch from main, make our changes, create a PR, get it reviewed and approved, then merge.
 
-Lastly we back-merge those changes from main to dev via a second branch and PR.
+This process is repeated a second time in order to back-merge those changes from main to dev via a second branch and PR.
 
 The flow is:
 
