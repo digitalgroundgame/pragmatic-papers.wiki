@@ -1,4 +1,4 @@
-## How to cut a Hotfix Release for `main`
+## Overview
 
 Our branch protection rules require a Pull Request (PR) to be reviewed and approved before merging.
 
