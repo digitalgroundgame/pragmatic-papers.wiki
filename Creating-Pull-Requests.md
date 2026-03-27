@@ -1,4 +1,4 @@
-## How to create Pull Requests for `dev`
+## Overview
 
 Our branch protection rules require a Pull Request (PR) to be reviewed and approved before merging commits into `dev`.
 
