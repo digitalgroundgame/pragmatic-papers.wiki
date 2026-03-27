@@ -1,4 +1,4 @@
-## Cutting Hotfix Releases for `main`
+## How to cut a Hotfix Release for `main`
 
 Our branch protection rules require PRs to be reviewed and approved before merging.
 
