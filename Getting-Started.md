@@ -5,7 +5,7 @@ Node.js version 20.9.0+
 pnpm
 ```
 
-### Quick Start
+## Quick Start
 
 1. [Clone the repo](https://github.com/digitalgroundgame/pragmatic-papers.git) and `cd` into it.
 
@@ -21,7 +21,7 @@ pnpm
 
 5. Open [http://localhost:8000](http://localhost:8000).
 
-## Private Font Setup
+### Private Font Setup
 
 The `@digitalgroundgame/fonts` package contains the proprietary display font. It is optional — the site works without it, falling back to system fonts. If you don't have access, skip this section.
 
@@ -81,19 +81,13 @@ Here are the most important scripts available in the root `package.json`:
 - `pnpm migrate:create "name_of_migration"`: Create the necessary migrations for your Pull Request, if the underlying data has changed. This is necessary in order to deploy your Pull Request on to our staging environment.
 
 > [!NOTE]
-> **Development Migrations**
+> **Database Migrations**
 >
-> You do not need to run migrations against your development database, because Drizzle will have already pushed any changes to the docker container for you.
+> You do not need to run migrations against your development database, since Drizzle ORM's push mode automatically syncs data changes to your database while in development mode.
 >
-> Payload uses Drizzle ORM's powerful push mode to automatically sync data changes to your database for you while in development mode. By default, this is enabled and is the suggested workflow to using Postgres and Payload while doing local development.
+> Migrations will be required for staging & production environments.
 
-### Production Migrations
+## Further Reading
 
-Migrations will be required for non-development database environments.
-
-- Please refer to the offical [Payload Migration Documentation](https://payloadcms.com/docs/database/migrations)
-
-## Useful Links
-
-- [Payload Documentation](https://payloadcms.com/docs/getting-started/what-is-payload)
-- [Payload Migration Documentation](https://payloadcms.com/docs/database/migrations)
+- [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute)
+- [Creating Migrations](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Migrations)
