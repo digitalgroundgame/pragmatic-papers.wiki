@@ -17,7 +17,7 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 
 ### Development
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — Dev, staging, and production overview
-- [Architecture Overview](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture-Overview)
+- [Architecture Overview](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture-Overview) — A high-level diagram and description of the stack
 
 ### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
