@@ -15,9 +15,7 @@ chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
 
 ## Why is this necessary?
 
-Hotfixes on main allow us to make patches to production without catching `main` all the way up to `dev`.
-
-This way we can address critical problems with production without having to wait for a full `dev` release.
+Hotfixes on main allow us to make time sensitive patches to production. This way we can address critical problems without having to wait for a full `dev` release.
 
 Back-merging allows us to keep both branches histories linear and in-sync.
 
