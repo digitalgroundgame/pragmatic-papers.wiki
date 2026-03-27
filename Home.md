@@ -1,17 +1,24 @@
 Welcome to The Pragmatic Papers Wiki!
 
+Welcome to the official wiki for **The Pragmatic Papers** — your go-to resource for onboarding, workflows, and team conventions.
+
+> New here? Start with [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started) and [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute).
+
+---
+
 ## Table of Contents
 
-### Introduction
-- [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started)
-- [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute)
-- [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments)
+### 🚀 Getting Started
+- [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started) — Set up the project locally
+- [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute) — Branching strategy, code style, and PR etiquette
+- [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — Dev, staging, and production overview
 
-### Tutorials
+### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
+- [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests)
 - [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
 - [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases)
 
-### Information
-- [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points)
-- [Documentation](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Documentation)
+### Reference
+- [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points) — How we estimate work
+- [Documentation](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Documentation) — Standards and guidelines
