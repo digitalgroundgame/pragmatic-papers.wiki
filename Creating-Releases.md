@@ -46,7 +46,7 @@ git pull origin dev
 gh pr create -f -B main
 ```
 
-6. Get it reviewed and approved, then merge (regular merge) into `main`.
+6. Get it reviewed and approved, then `Rebase and Merge` into `main`.
 
 7. Tag the release
 
