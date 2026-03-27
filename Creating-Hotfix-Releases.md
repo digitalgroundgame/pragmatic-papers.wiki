@@ -17,6 +17,8 @@ chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
 
 1. Create a new branch from main
 
+Hotfix branches must be prefixed as `hotfix/*`
+
 ```bash
 git checkout main
 git pull origin main
@@ -55,6 +57,8 @@ git push origin v1.0.0
 
 6. Back-merge local hotfix branch to dev
 
+Back-merge branches must be prefixed as `chore/back-merge-*`
+
 ```bash
 git checkout dev
 git pull origin dev
@@ -64,9 +68,4 @@ git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-7. Get it reviewed and approved, then merge. Delete the hotfix branch.
-
-```bash
-git branch -d hotfix/my-hotfix-branch
-git push origin --delete hotfix/my-hotfix-branch
-```
+7. Get it reviewed and approved, then merge.
