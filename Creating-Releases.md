@@ -1,4 +1,4 @@
-## How to cut a Release for `main` from `dev`
+## Cutting a Release for `main` from `dev`
 
 Our branch protection rules require a Pull Request (PR) to be reviewed and approved before merging.
 When dev is ready to release, we open a PR directly from `dev` into `main`.
