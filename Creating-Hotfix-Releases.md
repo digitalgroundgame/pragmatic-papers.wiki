@@ -14,6 +14,8 @@ git checkout -b hotfix/my-hotfix-branch
 
 2. Make your changes
 
+**Remember to bump the version in your commit.** This version should match your tag. See step 5.
+
 ```bash
 git add .
 git commit -m "fix: hotfix message"
@@ -40,11 +42,11 @@ git push origin v1.0.0
 > [!NOTE]
 > We use [semantic versioning](https://semver.org/) for our tags.
 
-5. Back-merge local hotfix branch to dev
+6. Back-merge local hotfix branch to dev
 
 ```bash
 git push origin hotfix/my-hotfix-branch
-gh pr merge -f -B dev
+gh pr create -f -B dev
 # -B is optional since dev is the default branch
 ```
 
