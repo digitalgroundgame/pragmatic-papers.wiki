@@ -66,3 +66,7 @@ git push origin v1.0.0
 ```bash
 gh release create v1.0.0 --target main -t "v1.0.0"
 ```
+
+## Further Reading
+
+- [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases)
