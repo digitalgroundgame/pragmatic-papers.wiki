@@ -11,8 +11,6 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 > [!NOTE] 
 > New here? Start with [Getting Started](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Getting-Started) and [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute).
 
----
-
 ## Table of Contents
 
 ### Quick Start
