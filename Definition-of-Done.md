@@ -50,3 +50,7 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 - This checklist applies to features, tasks, and bug fixes. Hotfix releases follow a 
   reduced checklist — see [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases).
 - When in doubt, ask. A slightly slower review is better than a broken production deploy.
+
+## Further Reading
+
+- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
