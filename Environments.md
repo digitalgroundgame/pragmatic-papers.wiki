@@ -1,3 +1,5 @@
+[← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
+
 ## Development
 
 Most of your time will be spent working on your local development server with Docker and Node.js.
