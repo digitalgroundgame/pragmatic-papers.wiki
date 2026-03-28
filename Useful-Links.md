@@ -1,6 +1,0 @@
-- Language: [Typescript](https://www.typescriptlang.org/docs/handbook/intro.html)
-- Library: [React](https://react.dev/reference/react)
-- Component Library: [shadcn/base-ui](https://ui.shadcn.com/docs/components)
-- Content Management System: [payloadcms](https://payloadcms.com/docs/getting-started/what-is-payload)
-- Server-Side Rendering Framework: [Next.js](https://nextjs.org/docs/15/app/getting-started)
-- Hosting: [coolify](https://coolify.dggpoliticalaction.org/)
