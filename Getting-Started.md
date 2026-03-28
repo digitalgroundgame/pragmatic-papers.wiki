@@ -1,3 +1,5 @@
+[← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
+
 ## Requirements
 ```
 docker
