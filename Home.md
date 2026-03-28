@@ -18,10 +18,7 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 ### Development
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — dev, preview, staging, and production overview
 - [Architecture Overview](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture-Overview) — A high-level diagram and description of the stack
-
-### Workflow
-
-- [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist)
+- [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist) — things to do before a branch merges
 
 ### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
