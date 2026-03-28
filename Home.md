@@ -2,6 +2,8 @@
 
 <img alt="The Pragmatic Papers Logo for Dark Mode" src="https://pragmaticpapers.com/the-pragmatic-papers-logo-light.svg" height="34" />
 
+## Overview
+
 Welcome to the official wiki for **The Pragmatic Papers** — your go-to resource for onboarding, workflows, and team conventions.
 
 > [!NOTE] 
@@ -17,7 +19,7 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 
 ### Development
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — dev, preview, staging, and production overview
-- [Architecture Overview](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture-Overview) — A high-level diagram and description of the stack
+- [Architecture](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture) — A high-level diagram and description of the stack
 - [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist) — things to do before a branch merges
 
 ### In-depth Tutorials
