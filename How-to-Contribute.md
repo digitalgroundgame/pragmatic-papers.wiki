@@ -1,3 +1,5 @@
+[← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
+
 We welcome contributions! All development work is organized through GitHub Issues, which track bugs, features, and tasks.
 
 ## Step by Step
