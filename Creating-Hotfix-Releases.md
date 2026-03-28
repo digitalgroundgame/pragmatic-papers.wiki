@@ -11,15 +11,15 @@ This process is repeated a second time in order to back-merge those changes from
 The flow is:
 
 ```
-hotfix/my-hotfix    →  PR → main       (branch 1)
-chore/back-merge    →  PR → dev        (branch 2, merges origin/main)
+hotfix/my-hotfix    →  PR → main       (branch off main)
+chore/back-merge    →  PR → dev        (branch off dev, merges origin/main)
 ```
 
 ## Why is this necessary?
 
-Hotfixes on main allow us to make time sensitive patches to production. This way we can address critical problems without having to wait for a full `dev` branch release.
+Hotfixes on main allow us to make time-sensitive patches to production. This way we can address critical problems without having to wait for a full `dev` branch release.
 
-Back-merging allows us to keep both branches histories linear and in-sync.
+Back-merging ensures `dev` has all production changes, keeping the branches' content in sync.
 
 ## Step by Step
 
@@ -35,13 +35,9 @@ git checkout -b hotfix/my-hotfix-branch
 
 2. Make your changes
 
-Every commit here will be merged linearly onto `main`. Consider rebasing to tidy up your commit history once your branch changes are done.
+Since we squash-merge in step 4, commit freely here — it all becomes a single commit on `main`.
 
-> [!NOTE]
-> If you want, this branch can contain two commits: the fix, and the `Release v1.0.0` commit that only changes `package.json`.
-> Our releases are based on the tags which can point to any commit, so a separate commit isn't mandatory, but could be informative for the git history itself.
-
-**Remember to bump the `package.json` version in your PR.** This version should match the tag on step 5.
+**Remember to bump the `package.json` version in your PR.** This version should match the tag in step 5.
 
 ```bash
 git add .
@@ -55,7 +51,7 @@ git push origin hotfix/my-hotfix-branch
 gh pr create -f -B main
 ```
 
-4. Get it reviewed and approved, then Squash-Merge it into main.
+4. Get it reviewed and approved, then squash-merge it into main.
 
 5. Tag the release
 
@@ -74,10 +70,10 @@ git push origin v1.0.0
 6. Create the release
 
 ```bash
-gh release create v1.0.0 -target main -t "v1.0.0"
+gh release create v1.0.0 --target main -t "v1.0.0"
 ```
 
-7. Back-merge local hotfix branch to dev
+7. Back-merge main into dev
 
 Back-merge branches must be prefixed as `chore/back-merge-*`
 
@@ -90,7 +86,10 @@ git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-8. Get it reviewed and approved, then merge.
+8. Get it reviewed and approved, then merge (not squash) into dev.
+
+> [!NOTE]
+> After the back-merge, `dev` will show as "1 ahead" of `main`. This is expected — the merge commit exists only on `dev`, but no content has diverged. The branches are in sync.
 
 ## Further Reading
 
