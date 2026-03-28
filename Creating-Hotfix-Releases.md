@@ -55,7 +55,7 @@ git push origin hotfix/my-hotfix-branch
 gh pr create -f -B main
 ```
 
-4. Get it reviewed and approved, then Merge (Normal Merge) it into main.
+4. Get it reviewed and approved, then Squash-Merge it into main.
 
 5. Tag the release
 
