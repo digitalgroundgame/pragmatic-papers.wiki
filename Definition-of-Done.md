@@ -20,7 +20,7 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 
 ### Database
 
-- [ ] Any required migrations have been written and tested locally
+- [ ] Any required migrations have been written and tested on the preview deploymen
 - [ ] Migrations are safe to run without downtime (non-destructive, backwards compatible where possible)
 - [ ] Seed data updated if necessary
 
