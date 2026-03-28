@@ -62,3 +62,7 @@ gh pr create -f -B dev
 Make sure to link the issue in the PR description so it closes automatically on merge.
 
 5. Get it reviewed and approved, then `Squash and Merge` into `dev`.
+
+## Further Reading
+
+- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
