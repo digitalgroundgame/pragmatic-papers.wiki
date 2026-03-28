@@ -1,6 +1,6 @@
-The Pragmatic Papers is a Next.js application with an embedded PayloadCMS instance, hosted on a Hetzner VPS managed by Coolify, and served globally via Cloudflare.
+[← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
 
----
+The Pragmatic Papers is a Next.js application with an embedded PayloadCMS instance, hosted on a Hetzner VPS managed by Coolify, and served globally via Cloudflare.
 
 ## System diagram
 
