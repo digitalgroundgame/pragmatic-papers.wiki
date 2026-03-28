@@ -1,3 +1,5 @@
+[← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
+
 ## Overview
 
 Our branch protection rules require a Pull Request (PR) to be reviewed and approved before merging commits into `dev`.
