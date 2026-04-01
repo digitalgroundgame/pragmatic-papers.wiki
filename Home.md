@@ -24,10 +24,10 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 - [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist) — things to do before a branch merges
 
 ### In-depth Tutorials
-- [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database)
-- [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests)
-- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
-- [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases)
+- [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database) — Getting mock data into your local db
+- [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests) 
+- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases) — Cutting regular releases
+- [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases) — Patching main directly
 
 ### Reference
 - [Story Points](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Story-Points) — How we estimate work
