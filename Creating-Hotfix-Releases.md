@@ -78,18 +78,19 @@ gh release create v1.0.0 --target main -t "v1.0.0"
 Back-merge branches must be prefixed as `chore/back-merge-*`
 
 ```bash
-git checkout dev
-git pull origin dev
+git checkout main
+git pull origin main
 git checkout -b chore/back-merge-v1.0.0
-git merge origin/main -m "Back-merge main into dev after v1.0.0 hotfix"
 git push origin chore/back-merge-v1.0.0
 gh pr create -f -B dev
 ```
 
-8. Get it reviewed and approved, then merge (not squash) into dev.
+8. Get it reviewed and approved, then merge (regular merge, not squash) into dev.
+
+Ignore the `This branch is out-of-date with the base branch` message along with the `Update Branch` button. If you press this button, GitHub will create an additional merge commit that we don't need. Simply merge the PR into dev.
 
 > [!NOTE]
-> After the back-merge, `dev` will show as "1 ahead" of `main`. This is expected — the merge commit exists only on `dev`, but no content has diverged. The branches are in sync.
+> After the back-merge, `main` will show as "1 behind" of `dev`. This is expected — the merge commit exists only on `dev`, but no content has diverged. The branches are in sync.
 
 ## Further Reading
 
