@@ -23,7 +23,7 @@ pnpm
 
 5. Open [http://localhost:8000](http://localhost:8000).
 
-### Private Font Setup
+## Private Font Setup
 
 The `@digitalgroundgame/fonts` package contains the proprietary display font. It is optional — the site works without it, falling back to system fonts. If you don't have access, skip this section.
 
