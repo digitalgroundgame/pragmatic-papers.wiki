@@ -37,11 +37,6 @@ The project `.npmrc` references `GH_FONT_READ` — you just need that variable s
 export GH_FONT_READ=ghp_your_token_here
 ```
 
-**Mac/Linux — `~/.npmrc`** (npm/pnpm-specific, no shell config needed):
-```ini
-//npm.pkg.github.com/:_authToken=ghp_your_token_here
-```
-
 **Windows (PowerShell)** — set permanently for your user:
 ```powershell
 [System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token_here", "User")
