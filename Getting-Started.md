@@ -31,17 +31,20 @@ If you do have access, create a **Classic GitHub Personal Access Token (PAT)** a
 
 The project `.npmrc` references `GH_FONT_READ` — you just need that variable set before running `pnpm install`. Choose whichever method suits you:
 
-**Mac/Linux — shell profile** (applies to every terminal automatically):
-```bash
-# ~/.zshrc or ~/.bashrc
-export GH_FONT_READ=ghp_your_token_here
-```
+- **Mac/Linux — shell profile** (applies to every terminal automatically):
 
-**Windows (PowerShell)** — set permanently for your user:
-```powershell
-[System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token_here", "User")
-```
-Alternatively, open **System Properties → Advanced → Environment Variables** (search "environment variables" in the Start menu) and add `GH_FONT_READ` under "User variables".
+  ```bash
+  # ~/.zshrc or ~/.bashrc
+  export GH_FONT_READ=ghp_your_token_here
+  ```
+
+- **Windows (PowerShell)** — set permanently for your user:
+
+  ```powershell
+  [System.Environment]::SetEnvironmentVariable("GH_FONT_READ", "ghp_your_token_here", "User")
+  ```
+
+  Alternatively, open **System Properties → Advanced → Environment Variables** (search "environment variables" in the Start menu) and add `GH_FONT_READ` under "User variables".
 
 Restart your terminal after setting the variable, then re-run `pnpm install`. You should see `✓ Fonts copied to public/fonts` in the output.
 
