@@ -3,7 +3,7 @@
 ## Requirements
 ```
 docker
-Node.js version 20.9.0+
+Node.js version 24.15.0+
 pnpm
 ```
 
