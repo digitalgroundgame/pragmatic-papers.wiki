@@ -7,8 +7,8 @@ When dev is ready to release, we open a PR directly from `dev` into `main`.
 
 The flow is:
 ```
-release/v1.0.0        →  PR → dev
-dev                   →  PR → main
+chore/v1.0.0        →  PR → dev
+dev                 →  PR → main
 ```
 
 ## Step by Step
@@ -19,7 +19,7 @@ dev                   →  PR → main
 ```bash
 git checkout dev
 git pull origin dev
-git checkout -b release/v1.0.0
+git checkout -b chore/v1.0.0
 ```
 
 2. Make your changes
@@ -28,8 +28,8 @@ Update the `package.json` version number. This version should match the tag in s
 
 ```bash
 git add .
-git commit -m "Release v1.0.0"
-git push origin release/v1.0.0
+git commit -m "Chore: Bump package.json to v1.0.0"
+git push origin chore/v1.0.0
 ```
 
 3. Create a pull request from your branch to `dev`
