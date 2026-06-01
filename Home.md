@@ -22,6 +22,7 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — dev, preview, staging, and production overview
 - [Architecture](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture) — A high-level diagram and description of the stack
 - [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist) — things to do before a branch merges
+- [PR Screenshots](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots) — auto-attaching E2E screenshots to PR descriptions
 
 ### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database) — Getting mock data into your local db
