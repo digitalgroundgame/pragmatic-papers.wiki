@@ -57,7 +57,7 @@ In order to see some basic content and website functionality it is key to seed y
 3. When you land on the dashboard click the `Seed your database` link.
 4. Wait a few moments and now your website will have some example content when returning to browsing `http://localhost:8000`
 
-Or seed from the terminal, without the browser, while `pnpm dev` is stopped (available once [#835](https://github.com/digitalgroundgame/pragmatic-papers/pull/835) is merged):
+Or seed from the terminal, without the browser, while `pnpm dev` is stopped:
 
 ```bash
 pnpm dev:db-seed

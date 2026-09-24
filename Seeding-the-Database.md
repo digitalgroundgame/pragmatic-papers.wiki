@@ -16,9 +16,6 @@ Seed scripts populate the database with sample content for development.
 
 ### From the terminal
 
-> [!NOTE]
-> Available once [#835](https://github.com/digitalgroundgame/pragmatic-papers/pull/835) is merged into `dev`.
-
 ```bash
 pnpm dev:db-seed
 ```
