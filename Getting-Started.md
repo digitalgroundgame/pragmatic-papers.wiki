@@ -57,6 +57,14 @@ In order to see some basic content and website functionality it is key to seed y
 3. When you land on the dashboard click the `Seed your database` link.
 4. Wait a few moments and now your website will have some example content when returning to browsing `http://localhost:8000`
 
+Or seed from the terminal, without the browser, while `pnpm dev` is stopped (available once [#835](https://github.com/digitalgroundgame/pragmatic-papers/pull/835) is merged):
+
+```bash
+pnpm dev:db-seed
+```
+
+It seeds the same content as the button, and works on an empty database too (e.g. right after `pnpm dev:db-nuke`). Like the button, it first deletes every article, volume, page and media file in the database, not just seeded ones. It only runs against a local database with local media storage.
+
 > [!TIP]
 > If your docker database ever gets into a unrecoverable state, or you are switch branches that have different database schemas, be sure to run `pnpm dev:db-nuke` to blow away your database and start fresh.
 
