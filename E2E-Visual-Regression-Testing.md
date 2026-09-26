@@ -1,8 +1,5 @@
 [← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
 
-> [!NOTE]
-> This page describes the local-first workflow from [#982](https://github.com/digitalgroundgame/pragmatic-papers/pull/982). Until that PR is merged, `dev` still generates baselines through CI and the Docker script doesn't compare screenshots.
-
 ## Overview
 
 Some Playwright E2E tests in `tests/e2e/*.spec.ts` take screenshots and compare them against committed baselines in `tests/e2e/__screenshots__/`. Font rendering and antialiasing differ per OS, so baselines are only ever rendered inside the pinned Playwright Docker image (x86_64 Linux Chromium, production Next.js server) — locally with `pnpm test:e2e:update-snapshots`, or by CI. On an x86_64 host the two have been verified pixel-identical, so **generate baselines locally and commit them with your PR**; CI then only has to confirm them. **Never generate or commit baselines from a bare local machine.**
