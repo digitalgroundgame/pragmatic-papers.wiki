@@ -1,8 +1,5 @@
 [← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
 
-> [!NOTE]
-> This page describes the repo once [#1210](https://github.com/digitalgroundgame/pragmatic-papers/pull/1210) is on `dev`. A branch cut before it still has screenshot baselines; `tests/e2e/README.md` on that branch says how they work.
-
 ## Overview
 
 The E2E suite no longer takes screenshots. There are no committed baselines, no `pnpm test:e2e:update-snapshots`, no **Update snapshot baselines** workflow and no `needs screenshots` label. This page keeps its old name so existing links still land here.

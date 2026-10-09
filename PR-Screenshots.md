@@ -1,8 +1,5 @@
 [← Table of Contents](https://github.com/digitalgroundgame/pragmatic-papers/wiki#table-of-contents)
 
-> [!NOTE]
-> This page describes the repo once [#1210](https://github.com/digitalgroundgame/pragmatic-papers/pull/1210) is on `dev`.
-
 ## Overview
 
 CI no longer attaches E2E screenshots to a PR. E2E tests are functional only, and a `page.screenshot()` call in a spec does nothing for the PR. This page is kept so existing links still land somewhere.
