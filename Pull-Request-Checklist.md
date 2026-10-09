@@ -22,7 +22,7 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 - [ ] Unit tests written for new logic (or existing tests updated if behavior changed)
 - [ ] Integration tests written for server components, API routes, and Payload hooks where applicable
 - [ ] End-to-end tests written for new user-facing flows where applicable
-- [ ] For visually significant UI changes, a screenshot assertion was added/updated in the relevant E2E test and any resulting baseline diffs were reviewed and intentional (see [E2E Visual Regression Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing))
+- [ ] For UI changes, the component's Storybook story was added/updated and `pnpm test:storybook` passes (see [E2E Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing) for where visual changes are reviewed)
 - [ ] All existing tests pass in CI
 - [ ] No unexplained drop in the coverage report posted to the PR
 
@@ -37,7 +37,7 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 - [ ] Implementation matches the agreed design
 - [ ] Tested across relevant breakpoints (mobile, tablet, desktop)
 - [ ] No obvious accessibility regressions (keyboard navigation, color contrast, focus states)
-- [ ] For UI changes, reviewer checks the auto-attached [PR Screenshots](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots) (if the E2E test added one) instead of pulling the branch just to look
+- [ ] For UI changes, reviewer checks the Storybook and Preview links at the top of the PR description (see [Reviewing Visual Changes](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots)) instead of pulling the branch just to look
 
 ### Deployment
 
@@ -58,8 +58,9 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
   logic it adds, even in files that aren't otherwise covered yet.
 - Coverage is informational, not a merge gate — a drop doesn't block a PR, but should 
   prompt a second look at whether new logic actually got tested.
-- The visual regression suite only catches pixel-level UI diffs it has a baseline for. 
-  It's a complement to manual/design review, not a replacement.
+- Nothing in CI compares pixels. Storybook's tests catch broken interactions and 
+  accessibility violations, not a layout that merely looks wrong, so a UI change needs 
+  a person to look at its stories and the PR preview.
 - This checklist applies to features, tasks, and bug fixes. Hotfix releases follow a 
   reduced checklist — see [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases).
 - When in doubt, ask. A slightly slower review is better than a broken production deploy.
@@ -67,6 +68,6 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 ## Further Reading
 
 - [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review) — automated PR review for infra/security consequences
-- [E2E Visual Regression Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing) — screenshot baselines and how to update them
-- [PR Screenshots](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots) — auto-attaching E2E screenshots to PR descriptions
+- [E2E Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing) — functional Playwright tests, and where visual changes are reviewed
+- [Reviewing Visual Changes](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots) — the Storybook and Preview links on a PR
 - [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases)
