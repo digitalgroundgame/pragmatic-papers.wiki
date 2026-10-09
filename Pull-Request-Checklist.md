@@ -10,8 +10,7 @@ in this checklist is satisfied. If an item doesn't apply to the change you can s
 ### Code
 
 - [ ] Code is self-reviewed by the author before requesting review
-- [ ] Pull request has been reviewed and approved by at least one other developer
-- [ ] The **`ready for review`** label has been added so [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review) can run an automated pass for infra/security consequences
+- [ ] The **Review acknowledged** check is on the PR's final commit: another developer approved it, or the **`ready for review`** label was added, [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review) ran its pass for infra/security consequences, and a person read it, dealt with what it found and replied `/reviewed`
 - [ ] No commented-out code or debugging artifacts left in
 - [ ] No new linter warnings or errors introduced
 

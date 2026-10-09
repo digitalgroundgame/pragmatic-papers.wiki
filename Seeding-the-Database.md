@@ -27,7 +27,6 @@ This runs the same seed as the button, with no browser or admin login. It starts
 - **It wipes your local content.** Like the button, it first deletes every article, volume, page, media file, topic, map asset, form and form submission in the database (not just seeded ones), plus the seed users and recommendation rankings. Re-running it gives you a fresh seed.
 - **Local only.** It refuses to run unless `DATABASE_URI` points at localhost and `USE_LOCAL_STORAGE=true`. Set `SEED_ALLOW_REMOTE=true` to override it if you really mean to.
 - **Declined the schema prompt?** If Drizzle asks to accept data loss and you say no, nothing is seeded and the command exits with code 1.
-- **Stale header or footer?** If the nav still shows old links when you next run `pnpm dev`, delete `.next/dev/cache` and restart ([#971](https://github.com/digitalgroundgame/pragmatic-papers/issues/971)).
 
 ## Creating Seeds
 
@@ -37,6 +36,24 @@ Seed creation is a great use case for AI Agents. Simply ask the agent to create 
 
 > [!IMPORTANT]
 > Give your seed function a trailing `context?: Record<string, unknown>` parameter and pass it on to `createArticle` (or to any `payload.create` / `update` you call directly). `pnpm dev:db-seed` runs outside Next.js with `{ disableRevalidate: true }`, and without it the page revalidation in Payload hooks throws. `tests/integration/seed.test.ts` catches a missed one. See [`making-seeds.md`](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/src/endpoints/seed/making-seeds.md) for the full pattern.
+
+## Showing a Seed Article on a Preview or Staging
+
+The seed only runs on your machine. To put a feature's demo article on a PR's preview, list it in the showcase catalog ([`src/endpoints/seed/showcase.ts`](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/src/endpoints/seed/showcase.ts)) and opt the PR in, either way:
+
+- add the **`showcase`** label, which picks up the articles the PR adds to the catalog, or
+- put a `Showcase: <slug>` line in the PR description.
+
+After each deploy, CI pushes those articles to the preview and turns the line into links to them at the top of the PR description. It only adds articles whose slug is missing and never deletes anything.
+
+You can also push from your machine, as an account on the target site that has an author role (`SHOWCASE_EMAIL` / `SHOWCASE_PASSWORD`):
+
+```bash
+pnpm showcase 748 my-feature-demo       # PR 748's preview
+pnpm showcase staging my-feature-demo   # staging (SHOWCASE_STAGING_URL), as drafts
+```
+
+`pnpm showcase <target>` with no slugs lists the catalog. See [`making-seeds.md`](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/src/endpoints/seed/making-seeds.md) for the details.
 
 ## Utility Functions
 
@@ -69,21 +86,28 @@ Seed creation is a great use case for AI Agents. Simply ask the agent to create 
 - `validateWriters(writers)` - Throws if no writers provided
 - `getWriterOrThrow(writers, index)` - Gets writer by index with validation
 
-### Block Helpers (in feature files)
+### Block Helpers
 
-**Media Blocks:**
+**Media Blocks** (`richtext.ts`):
 
 ```typescript
-createMediaBlock(mediaId) // Single image block
+createMediaBlockNode(mediaId) // Single image block
 ```
 
-**Media Collage Blocks:**
+**Media Collage Blocks** (`features/media-collage.ts`):
 
 ```typescript
 createMediaCollageBlock(mediaIds[], layout) // 'grid' or 'carousel'
 ```
 
-TODO 
-- Add createFootnotesBlock
-- Add createMathBlock
-- Export createSocialEmbedBlock
+**Other blocks**, each in its feature file under `features/`:
+
+```typescript
+createFootnoteInlineBlock(...)  // footnotes.ts
+createMathInlineBlock(math)     // math-blocks.ts
+createMathDisplayBlock(math)    // math-blocks.ts
+createSocialEmbedBlock(...)     // social-embeds.ts
+createBannerBlock(...)          // banners.ts
+createCodeBlock(...)            // code-blocks.ts
+createTimelineBlock(...)        // timeline.ts
+```

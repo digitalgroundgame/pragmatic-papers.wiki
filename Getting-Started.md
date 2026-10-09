@@ -13,12 +13,16 @@ pnpm
 
 2. *(Optional)* Set up the private display font — see [Private Font Setup](#private-font-setup) below. Don't worry you can come back to this later.
 
-3. Run `pnpm install`. The preinstall hook copies `apps/pragmatic-papers/.env` from `.env.example` if missing.
-
-4. Start dev:
+3. Create `.env` from `.env.example` if it does not exist:
 
    ```bash
-   pnpm dev
+   cp .env.example .env
+   ```
+
+4. Install dependencies and start dev:
+
+   ```bash
+   pnpm install && pnpm dev
    ```
 
 5. Open [http://localhost:8000](http://localhost:8000).
@@ -78,6 +82,13 @@ Here are the most important scripts available in the root `package.json`:
 - `pnpm dev:db`: Start the development docker container. This happens automatically when running `pnpm dev`.
 - `pnpm dev:db-down`: Stop the development docker container.
 - `pnpm dev:db-nuke`: Stop the container *and* remove the database volume.
+- `pnpm dev:db-fresh`: Rebuild the schema by re-running every migration from scratch, keeping the volume. This is the path preview, staging and production take, so it catches migration problems that push mode hides.
+- `pnpm dev:db-seed`: Seed the database from the terminal (see above).
+- `pnpm storybook`: Start Storybook on [http://localhost:6006](http://localhost:6006), with a story for every block and component.
+- `pnpm test:unit`: Run the unit tests.
+- `pnpm test:storybook`: Run every Storybook story in headless Chromium, with an accessibility check. Needs Playwright's Chromium: `pnpm exec playwright install chromium`.
+- `pnpm test:integration`: Run the integration tests against a throwaway Postgres in Docker.
+- `pnpm test:e2e`: Run the Playwright end-to-end tests, also against a throwaway Postgres (see [E2E Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing)).
 - `pnpm lint:fix`: Lint files with `eslint`.
 - `pnpm format:fix`: Format files with `prettier`.
 - `pnpm check-types`: Runs typescript compiler in no emit mode to check for type errors.
@@ -93,4 +104,4 @@ Here are the most important scripts available in the root `package.json`:
 ## Further Reading
 
 - [How to Contribute](https://github.com/digitalgroundgame/pragmatic-papers/wiki/How-to-Contribute)
-- [Creating Migrations](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Migrations)
+- [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-the-Database)

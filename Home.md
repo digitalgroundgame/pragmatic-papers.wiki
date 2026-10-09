@@ -22,14 +22,14 @@ Welcome to the official wiki for **The Pragmatic Papers** — your go-to resourc
 - [Environments](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Environments) — dev, preview, staging, and production overview
 - [Architecture](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Architecture) — A high-level diagram and description of the stack
 - [Pull Request Checklist](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Pull-Request-Checklist) — things to do before a branch merges
-- [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review) — automated PR review for infra/security consequences
+- [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review) — automated PR review for infra/security consequences, and the review gate on `dev`
 - [E2E Testing](https://github.com/digitalgroundgame/pragmatic-papers/wiki/E2E-Visual-Regression-Testing) — functional Playwright tests, and where visual changes are reviewed instead (Storybook and the PR preview)
 - [Reviewing Visual Changes](https://github.com/digitalgroundgame/pragmatic-papers/wiki/PR-Screenshots) — the Storybook and Preview links on a PR, which replaced E2E screenshots
 
 ### In-depth Tutorials
 - [Seeding the Database](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Seeding-The-Database) — Getting mock data into your local db
 - [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests) 
-- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases) — Cutting regular releases
+- [Creating Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Releases) — The weekly release train, and cutting a release by hand
 - [Creating Hotfix Releases](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Hotfix-Releases) — Patching main directly
 
 ### Reference
