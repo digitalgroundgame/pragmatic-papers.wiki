@@ -2,7 +2,7 @@
 
 ## Overview
 
-Pull requests targeting `dev` can get an automated review from Claude Code. It's opt-in per PR — add the **`ready for review`** label and the [Claude Code Review workflow](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/.github/workflows/claude-review.yml) (`claude-review.yml`) runs the repo's [`code-review` skill](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/.claude/skills/code-review/SKILL.md) against the diff and posts findings directly on the PR.
+Pull requests targeting `dev` can get an automated review from Claude Code. It's opt-in per PR — add the **`in review`** label and the [Claude Code Review workflow](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/.github/workflows/claude-review.yml) (`claude-review.yml`) runs the repo's [`code-review` skill](https://github.com/digitalgroundgame/pragmatic-papers/blob/dev/.claude/skills/code-review/SKILL.md) against the diff and posts findings directly on the PR.
 
 > [!NOTE]
 > Claude never approves a PR or requests changes, and its review is not a required check. What gates merging into `dev` is the **Review acknowledged** check, which only a person can give (see [The Review Gate](#the-review-gate)). The workflow's own check does go red when the review reports a blocker, to mark the commit it reviewed.
@@ -25,7 +25,7 @@ It also reasons across the project's four runtime contexts — local dev, CI, pr
 ## Triggering It
 
 1. Open your PR against `dev` as usual (see [Creating Pull Requests](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Creating-Pull-Requests)).
-2. Add the **`ready for review`** label.
+2. Add the **`in review`** label.
 3. The **PR events** workflow (`pr-events.yml`) sees the label and starts `claude-review.yml` on the PR's branch. It checks out the PR, runs the review, and posts a top-level summary comment plus inline comments anchored to specific files/lines for concrete findings.
 
 Drafts are skipped: a labeled draft gets its review when it's marked ready. PRs from forks are skipped too.

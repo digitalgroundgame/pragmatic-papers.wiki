@@ -73,7 +73,7 @@ Leave the hidden `<!-- ... -->` markers around those links where they are; CI re
 
 5. Get it reviewed
 
-A PR into `dev` needs the **Review acknowledged** check on its final commit. Someone else approves it, or, on your own PR, you add the **`ready for review`** label to get a Claude review, deal with what it finds and reply `/reviewed`. A push afterwards needs a new approval or reply. See [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review).
+A PR into `dev` needs the **Review acknowledged** check on its final commit. Someone else approves it, or, on your own PR, you add the **`in review`** label to get a Claude review, deal with what it finds and reply `/reviewed`. A push afterwards needs a new approval or reply. See [Claude Code Review](https://github.com/digitalgroundgame/pragmatic-papers/wiki/Claude-Code-Review).
 
 6. Merge it
 
